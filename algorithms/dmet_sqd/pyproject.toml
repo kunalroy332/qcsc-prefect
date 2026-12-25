@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dmet-sqd"
+version = "0.1.0"
+description = "Density matrix embedding with spin-resolved Schmidt baths and FCI, DMRG or sample-based quantum diagonalization (SQD) fragment solvers."
+authors = [{ name = "Kunal Kumar", email = "66511034+kunalroy332@users.noreply.github.com" }]
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pyscf"]
+
+[project.optional-dependencies]
+dmrg = ["block2"]
+sqd = ["ffsim", "qiskit-addon-sqd"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
