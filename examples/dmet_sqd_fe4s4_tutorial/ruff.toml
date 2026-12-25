@@ -1,0 +1,5 @@
+extend = "../../pyproject.toml"
+
+[lint]
+# research scripts keep the dense numerical style of the original code
+ignore = ["E501", "E701", "E702", "E703", "E731", "E741", "E402", "E401", "F401", "F841", "F811", "E722", "E711", "E712", "F403", "F405"]
